@@ -84,7 +84,7 @@
         <framework src="Security.framework" />
         <framework src="CFNetwork.framework" />
         <framework src="CoreGraphics.framework" />
-        <framework src="Webkit.framework" />
+        <framework src="WebKit.framework" />
         <framework src="libc++.1.tbd" />
     </platform>
 
